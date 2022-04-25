@@ -45,6 +45,10 @@ Rox_ErrorCode rox_function_name(Output1, ..., Outputn, Input1, ... InputN)
    Rox_Object obj1 = NULL;
    Rox_Object obj2 = NULL;
 
+   // Check Inputs pointers nullity, check sizes, check bounds
+
+   // Check Outputs pointers nullity, check sizes
+
    // Internal memory dynamic allocation
 
    error = rox_new(&obj1);
