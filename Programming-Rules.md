@@ -30,7 +30,7 @@ The first parameters are read/write (output) parameters, The last parameters are
 
 * The standard structure of a function is the following:
 
-```
+```C
 Rox_ErrorCode rox_function_name(Output1, ..., Outputn, Input1, ... InputN)
 {
    Rox_ErrorCode error = ROX_ERROR_NONE;
