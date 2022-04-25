@@ -30,7 +30,8 @@ The first parameters are read/write (output) parameters, The last parameters are
 
 * The standard structure of a function is the following:
 
-`Rox_ErrorCode rox_function_name(Output1, ..., Outputn, Input1, ... InputN)
+```
+Rox_ErrorCode rox_function_name(Output1, ..., Outputn, Input1, ... InputN)
 {
    Rox_ErrorCode error = ROX_ERROR_NONE;
 
@@ -67,7 +68,8 @@ function_terminate: // An unique label per function
    ROX_ERROR_CHECK( rox_del(&obj2); )
 
    return error; // An unique return point per function
-}`
+}
+```
 
 * The standard label name must be `function_terminate` since the macro `ROX_ERROR_CHECK_TERMINATE` will goto this label.
 
