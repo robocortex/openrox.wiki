@@ -72,7 +72,7 @@ function_terminate: // An unique label per function
 * The standard label name must be `function_terminate` since the macro `ROX_ERROR_CHECK_TERMINATE` will goto this label.
 
 
-* A rox\_xxx\_del() function does nothing if the input pointer is NULL.
+* A `rox_xxx_del()` function does nothing if the input pointer is NULL.
 
 # Structures
 
