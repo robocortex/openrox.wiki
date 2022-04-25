@@ -80,7 +80,8 @@ function_terminate: // An unique label per function
 
 Structures are suffixed with `_Struct`:
 
-`//! Structure XXX
+```C
+//! Structure XXX
 struct Rox_XXX_Struct 
 {
    //! The integer member a
@@ -88,7 +89,8 @@ struct Rox_XXX_Struct
 
    //! The real member b
   Rox_Real b;
-};`
+};
+```
 
 Alias to structures are defined using typedef in order to avoid to declare struct Rox_XXX_Struct structname; allowing therefore to declare Rox_XXX_Struct strcutname; directly
 
