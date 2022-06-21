@@ -19,8 +19,6 @@ In low levels, every function may be written for different data types and/or usi
 
 **--- HIGHER LEVELS --- **
 
-Level 2 : Core : Intermediate level. Contains primitive and small logic blocks dedicated to computer vision. Linear Algebra functions, jacobian computation, point detectors, point descriptors and other region matching are all defined in this level.
+Level 2 : Core : Intermediate level. Contains primitive and small logic blocks dedicated to computer vision. Linear Algebra functions, jacobian computation, point detectors, point descriptors and other region matching are all defined in this level. This level also contains the logic blocks (Plane tracking, template detection, slam, etc.) and objects. all parameters, constants, etc. should be defined at this level inside the objects.
 
-Level 3 : Logic : High level. This level contains the high level logic blocks (Plane tracking, template detection, slam, etc.) and objects. all parameters, constants, etc. should be defined at this level inside the objects.
-
-Level 4 : User  : Very High Level : This level is dedicated to final users. It should only be a concatenation or simplification of objects found in the previous level. Applied to specific needs.
+Level 3 : User  : High Level : This level is dedicated to final users. It should only be a concatenation or simplification of objects found in the previous level. Applied to more specific needs but still general enough to be used as building blocks for more complex applications.
